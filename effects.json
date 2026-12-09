@@ -17,15 +17,6 @@
     "name": "SOUND_CLICK_FAIL",
     "type": "soundLevel"
   },
-  "SOUND_DISPENSER_PROJECTILE_LAUNCH": {
-    "data": 1000,
-    "name": "SOUND_CLICK",
-    "type": "soundLevel"
-  },
-  "SOUND_FIREWORK_SHOOT": {
-    "name": "LAUNCH",
-    "type": "soundEvent"
-  },
   "SOUND_EXTINGUISH_FIRE": {
     "name": "EXTINGUISH_FIRE",
     "type": "soundEvent"
@@ -189,5 +180,21 @@
   "SOUND_SKELETON_TO_STRAY": {
     "name": "CONVERT_TO_STRAY",
     "type": "soundEvent"
+  },
+  "SOUND_ICICLE_LAND": {
+    "name": "block.icicle.land",
+    "type": "playSound"
+  },
+  "SOUND_ZOMBIE_TO_FROSTBITE": {
+    "name": "mob.zombie.converted_to_frostbite",
+    "type": "playSound"
+  },
+  "SOUND_FROSTBITE_TO_ZOMBIE": {
+    "name": "mob.frostbite.converted_to_zombie",
+    "type": "playSound"
+  },
+  "SOUND_DROWNED_TO_ZOMBIE": {
+    "name": "mob.drowned.converted_to_zombie",
+    "type": "playSound"
   }
 }
