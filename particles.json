@@ -156,6 +156,9 @@
   "minecraft:flash": {
     "bedrock_id": "geyseropt:flash"
   },
+  "minecraft:freezing": {
+    "bedrock_id": "minecraft:freezing_ambient"
+  },
   "minecraft:geyser": {
     "built_in": {}
   },
