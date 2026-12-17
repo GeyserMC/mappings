@@ -7185,7 +7185,7 @@
     "minecraft:potted_open_eyeblossom",
     "minecraft:potted_closed_eyeblossom"
   ],
-  "data_version": 5132,
+  "data_version": 5141,
   "requires_may_build": [
     "minecraft:repeater[delay=1,facing=north,locked=true,powered=true]",
     "minecraft:repeater[delay=1,facing=north,locked=true,powered=false]",
