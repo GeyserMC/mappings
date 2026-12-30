@@ -42,7 +42,7 @@
     "bedrock_id": "geyseropt:crimson_spore"
   },
   "minecraft:crit": {
-    "bedrock_id": "minecraft:critical_hit_emitter"
+    "bedrock_id": "minecraft:basic_crit_particle"
   },
   "minecraft:current_down": {
     "bedrock_id": "minecraft:bubble_column_down_particle"
@@ -349,7 +349,7 @@
     "built_in": {}
   },
   "minecraft:totem_of_undying": {
-    "bedrock_id": "minecraft:totem_particle"
+    "bedrock_id": "minecraft:totem_manual"
   },
   "minecraft:trail": {
     "built_in": {}
