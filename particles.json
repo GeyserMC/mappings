@@ -42,7 +42,7 @@
     "bedrock_id": "geyseropt:crimson_spore"
   },
   "minecraft:crit": {
-    "bedrock_id": "minecraft:critical_hit_emitter"
+    "bedrock_id": "minecraft:basic_crit_particle"
   },
   "minecraft:current_down": {
     "bedrock_id": "minecraft:bubble_column_down_particle"
@@ -99,7 +99,7 @@
     "bedrock_id": "minecraft:electric_spark_particle"
   },
   "minecraft:enchant": {
-    "bedrock_id": "minecraft:enchanting_table_particle"
+    "built_in": {}
   },
   "minecraft:enchanted_hit": {
     "bedrock_id": "geyseropt:enchanted_hit_single"
@@ -156,6 +156,9 @@
   "minecraft:flash": {
     "bedrock_id": "geyseropt:flash"
   },
+  "minecraft:freezing": {
+    "bedrock_id": "minecraft:freezing_ambient"
+  },
   "minecraft:geyser": {
     "built_in": {}
   },
@@ -210,9 +213,6 @@
   },
   "minecraft:item_slime": {
     "particle_type": "SLIME"
-  },
-  "minecraft:item_snowball": {
-    "particle_type": "SNOWBALL_POOF"
   },
   "minecraft:landing_honey": {
     "bedrock_id": "geyseropt:landing_honey"
@@ -349,7 +349,7 @@
     "built_in": {}
   },
   "minecraft:totem_of_undying": {
-    "bedrock_id": "minecraft:totem_particle"
+    "bedrock_id": "minecraft:totem_manual"
   },
   "minecraft:trail": {
     "built_in": {}

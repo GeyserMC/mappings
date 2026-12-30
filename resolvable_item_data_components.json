@@ -824,6 +824,29 @@
     [],
     [],
     [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
     [
       {
         "type": "holder",
@@ -1396,6 +1419,7 @@
     [],
     [],
     [],
+    [],
     [
       {
         "type": "holder",
@@ -1423,6 +1447,7 @@
         "registry": "minecraft:chicken_variant"
       }
     ],
+    [],
     [],
     [],
     [],
@@ -1873,6 +1898,15 @@
         "type": "holder",
         "allows_direct_over_network": true,
         "component": "minecraft:jukebox_playable",
+        "reference": "minecraft:flurry",
+        "registry": "minecraft:jukebox_song"
+      }
+    ],
+    [
+      {
+        "type": "holder",
+        "allows_direct_over_network": true,
+        "component": "minecraft:jukebox_playable",
         "reference": "minecraft:lava_chicken",
         "registry": "minecraft:jukebox_song"
       }
@@ -2025,6 +2059,8 @@
         "registry": "minecraft:instrument"
       }
     ],
+    [],
+    [],
     [],
     [],
     [],
