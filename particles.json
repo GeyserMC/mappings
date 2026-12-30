@@ -99,7 +99,7 @@
     "bedrock_id": "minecraft:electric_spark_particle"
   },
   "minecraft:enchant": {
-    "bedrock_id": "minecraft:enchanting_table_particle"
+    "built_in": {}
   },
   "minecraft:enchanted_hit": {
     "bedrock_id": "geyseropt:enchanted_hit_single"
